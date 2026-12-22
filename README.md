@@ -1,5 +1,7 @@
 # ServicePulse
 
+[Open the live dashboard](https://servicepulse-analytics.vercel.app/) · [View the API response](https://servicepulse-analytics.vercel.app/api/usage)
+
 ServicePulse helps an operations lead decide which of eight services to investigate first. In the final seven days of the dataset, `search` had the largest weekly rise in error rate, from **0.84% to 2.70%**. Select **Inspect service** to compare daily error rates and p95 latency.
 
 ![October 30 dashboard highlighting rising search errors](docs/overview.png)
